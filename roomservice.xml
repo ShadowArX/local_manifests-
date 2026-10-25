@@ -69,4 +69,16 @@
          remote="github"
          revision="13.0" />
 
+<remove-project name="LineageOS/android_packages_services_Telephony" />
+<project name="ShadowArX/android_packages_services_Telephony"
+         path="packages/services/Telephony"
+         remote="github"
+         revision="lineage-20.0" />
+
+<remove-project name="LineageOS/android_packages_providers_TelephonyProvider" />
+<project name="ShadowArX/android_packages_providers_TelephonyProvider"
+         path="packages/providers/TelephonyProvider"
+         remote="github"
+         revision="lineage-20.0" />
+  
   </manifest>
