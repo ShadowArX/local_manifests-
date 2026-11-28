@@ -50,32 +50,22 @@
            path="system/bpf"
            remote="github"
            revision="13.0-r75" />
-  <remove-project name="crdroidandroid/android_system_core" />
-  <project name="ShadowArX/android_system_core"
+  
+  <remove-project name="system_core" />
+  <project name="ShadowArX/system_core"
            path="system/core"
            remote="github"
-           revision="13.0" />
+           revision="13" />
 
 <!-- patches-->
-<remove-project name="LineageOS/android_packages_providers_ContactsProvider" />
+<remove-project name="android_packages_providers_ContactsProvider" />
 <project name="ShadowArX/android_packages_providers_ContactsProvider"
          path="packages/providers/ContactsProvider"
          remote="github"
          revision="lineage-20.0" />
-  
-<remove-project name="crdroidandroid/android_frameworks_base" />
-<project name="ShadowArX/android_frameworks_base"
-         path="frameworks/base"
-         remote="github"
-         revision="13.0" />
 
-<remove-project name="LineageOS/android_packages_services_Telephony" />
-<project name="ShadowArX/android_packages_services_Telephony"
-         path="packages/services/Telephony"
-         remote="github"
-         revision="lineage-20.0" />
 
-<remove-project name="LineageOS/android_packages_providers_TelephonyProvider" />
+<remove-project name="android_packages_providers_TelephonyProvider" />
 <project name="ShadowArX/android_packages_providers_TelephonyProvider"
          path="packages/providers/TelephonyProvider"
          remote="github"
